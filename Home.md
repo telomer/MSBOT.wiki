@@ -1,1 +1,1 @@
-![image](https://github.com/telomer/MSBOT/assets/4921586/f5b96299-9563-4a02-b7ea-e5353155f72d)
+![image](https://github.com/telomer/MSBOT/assets/4921586/7275bc2e-bc55-4e03-bb27-4984c77b5332)
